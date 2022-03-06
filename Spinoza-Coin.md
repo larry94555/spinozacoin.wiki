@@ -1,0 +1,11 @@
+Spinoza Coin is the working name for a proposal to mainstream a decentralized, autonomous service layer.
+
+The goal is to provide a decentralized infrastructure that can be used for technical and nontechnical people to build self-run services that provide an infrastructure to keep the service running over time.
+
+A decentralized service is any service that has no central control over the operation of the service.  The idea is that any action consists either of preplanned policy (the algorithm is the boss) or majority-led peer-to-peer activity.  In other words, all nodes on the internet are eligible for joining the network, all developers are eligible for developing code on the project, and "accepted" developers and "preplanned" policy have the ability of setting or changing the membership criteria and setting or changing the algorithm for the larger service.
+
+The advantage of a decentralized service is that it is more open to talent and insight than a centralized system.  The decentralized service is more resistant to disruption by an actor and can be more efficiently run since it is algorithmically driven and crowdsourced driven rather than profit-driven. If incentives are properly set up the full power of demand can be consumed and distributed to the full power of those who the most work.
+
+This is an unproven model.  Is it truly possible to write an autonomous, self-run service like a vending machine without centralized control?  Is it truly possible to avoid bugs, hacks, and others who will seek to corrupt the algorithm once there is money to be made from doing so?  Is it possible to build sufficient trust in such a system that it can attract development talent and that its services can attract spending from consumers and existing businesses?
+
+My purpose in working on this is not because I am certain that it will work.  I am not.  It is the interest in the experiment and the technical challenge.  Can such a service be built such that it works?  The fact that I don't know makes very excited because it means that until it is disproven, such an approach might work. 
