@@ -1,5 +1,27 @@
 Phase 1 is the foundation for the service.  It focuses on the broadcast protocol and the node directory.  The node directory governs the state of the registered nodes which provides enough information to generate the summary nodes.  All confirmed global messages are saved in the global message block chain.
 
+# Node Directory
+
+All registered nodes are assigned a node id in the node directory. The node directory tracks status, reputation, public key, port, and host.  The state of the node directory is determined by the checkpoint.  It is acceptable that all registered nodes have different node directory states but for a given a checkpoint, all node directories must agree.
+
+The node directory keeps track of checkpoint number and node information for all registered nodes. Any node that has a lower checkpoint than another node is "behind" and needs to update the difference.  
+
+The node directory protocol is trustless.  Any difference is verifiable through the message block.  All changes in the node directory can be derived from syncing up with the global message blockchain.  More details on the global message blockchain are found in the next section.
+
+# Broadcast Protocol
+
+The broadcast protocol is used to support global messages.  These are messages that are broadcast to all registered nodes and which are tracked in the message block chain.
+
+To speed up global messages, messages are broadcast and confirmed through the summary nodes.  These are the nodes that have been up the longest which have a positive reputation.  The summary nodes can change after global message update to the node directory.
+
+Any external node can initiate a broadcast with a registered node.  A registered node that forwards the message to a summary node.  In each case, a receipt is returned that can verify the action.  The external node receives a receipt of all nodes in the current neighborhood that received the message and all nodes in the next neighborhood that received the message.  The node includes the node id.  The external node can use the update_nodes directory to validate the receipt.
+
+The registered node receives a receipt of all nodes in the current neighborhood of summary nodes that received the message and all nodes in the next neighborhood of summary nodes that received the message.  The registered node is expected to validate the receipts and sign its validation.  Any node that does not follow protocol can be reported by the external node.
+
+The summary node that receives the request initiates the broadcast which includes itself as the starting point and a random step.  It then proceeds to broadcast to all summary nodes in the current neighborhood and all summary nodes in the next neighborhood.  It then returns the receipts to the requestor.  If any node is down, the node is reported to all the summary nodes and in the receipt instead of a hash, the value is "down".
+
+To avoid that nodes are skipped, it is expected that all nodes will validate the node that is reported as down.  The requestor node can do the same.  Node are reported as down based on node id.  
+
 # Supported Message Types
 
 For Phase 1, the following message types are supported:
