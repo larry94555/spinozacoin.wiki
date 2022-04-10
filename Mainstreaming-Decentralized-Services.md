@@ -16,5 +16,8 @@ In my view, all the friction and disincentives stem from private keys.  While th
 
 I believe that we can preserve all the benefits of decentralization and remove the brittleness by replacing private keys with user accounts that are protected by multi-factor authentication and a self-run process that requires human interaction.     
 
+**What's different about Spinoza Coin?**
 
-What's different about Elyseum?
+Spinoza Coin makes a fundamentally different take on decentralization.  Instead of placing the blockchain as the fundamental layer, the fundamental layer is now about reliable, validatable messages.  Instead of relying on private keys, spinoza coin uses user accounts that may or may not be anonymous.  Users can select their level of privacy.  
+
+The hypothesis of this approach is that decentralization can be preserved and strengthened by removing the dependency on private keys for accounts.  Private keys are still at the networking level to validate broadcasting.
